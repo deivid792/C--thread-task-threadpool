@@ -1,0 +1,14 @@
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\MultithreadingBenchmarkDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\MultithreadingBenchmarkDemo.AssemblyInfoInputs.cache
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\MultithreadingBenchmarkDemo.AssemblyInfo.cs
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\MultithreadingBenchmarkDemo.csproj.CoreCompileInputs.cache
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\bin\Debug\net9.0\MultithreadingBenchmarkDemo.exe
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\bin\Debug\net9.0\MultithreadingBenchmarkDemo.deps.json
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\bin\Debug\net9.0\MultithreadingBenchmarkDemo.runtimeconfig.json
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\bin\Debug\net9.0\MultithreadingBenchmarkDemo.dll
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\bin\Debug\net9.0\MultithreadingBenchmarkDemo.pdb
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\MultithreadingBenchmarkDemo.dll
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\refint\MultithreadingBenchmarkDemo.dll
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\MultithreadingBenchmarkDemo.pdb
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\MultithreadingBenchmarkDemo.genruntimeconfig.cache
+C:\Users\deivi\OneDrive\Desktop\MultithreadingBenchmarkDemo\obj\Debug\net9.0\ref\MultithreadingBenchmarkDemo.dll
